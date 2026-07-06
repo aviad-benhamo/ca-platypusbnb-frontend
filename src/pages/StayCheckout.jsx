@@ -100,7 +100,7 @@ export function StayCheckout() {
                                         <CreditCardIcon /> Credit or debit card
                                     </span>
                                 </div>
-                                <input placeholder="Card number" defaultValue="4580 1234 5678 9012" />
+                                <input placeholder="Card number" defaultValue="4242 4242 4242 4242" />
                                 <div className="payment-row">
                                     <input placeholder="Expiration" defaultValue="12/26" />
                                     <input placeholder="CVV" defaultValue="123" />

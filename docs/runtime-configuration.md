@@ -50,6 +50,8 @@ The repository currently supports two frontend data modes.
 - Variable name: `VITE_GOOGLE_MAPS_API_KEY`
 - Expected value: a browser-restricted Google Maps key
 - Git policy: never commit a real key to the repository
+- Restriction guidance: use Google Cloud HTTP referrer restrictions for the
+  local and deployed frontend origins that are allowed to load the map
 
 ## Build Output Behavior
 

@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react'
 import { userService } from '../services/user'
 import { login } from '../store/actions/user.actions'
 
+const DEMO_LOGIN_PASSWORD = 'demo-local-login-password'
+
 export function LoginModal({ onClose }) {
     const [users, setUsers] = useState([])
 
@@ -16,7 +18,7 @@ export function LoginModal({ onClose }) {
 
     async function onLogin(user) {
         try {
-            await login({ username: user.username, password: 'mySecretPassword' })
+            await login({ username: user.username, password: DEMO_LOGIN_PASSWORD })
             onClose()
         } catch (err) {
             console.log('Login failed', err)

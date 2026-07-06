@@ -1,6 +1,7 @@
 import { storageService } from '../async-storage.service'
 
 const STORAGE_KEY_LOGGEDIN_USER = 'loggedinUser'
+const DEMO_USER_PASSWORD = 'demo-local-user-password'
 
 export const userService = {
     login,
@@ -111,7 +112,7 @@ async function _createUsers() {
             fullname: 'Hodaya Traveler',
             imgUrl: 'https://i.ibb.co/20H9S68G/hodaya.jpg',
             username: 'Hodaya Traveler',
-            password: 'secret',
+            password: DEMO_USER_PASSWORD,
             wishlist: [],
             reviews: [
                 {
@@ -131,7 +132,7 @@ async function _createUsers() {
             fullname: 'Aviad Host',
             imgUrl: 'https://i.ibb.co/QF359h8M/aviad.jpg',
             username: 'Aviad Host',
-            password: 'secret',
+            password: DEMO_USER_PASSWORD,
             wishlist: [],
         },
     ]

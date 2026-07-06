@@ -4,6 +4,8 @@ import { useNavigate, useLocation } from 'react-router'
 import { userService } from '../services/user'
 import { login } from '../store/actions/user.actions.js'
 
+const DEMO_LOGIN_PASSWORD = 'demo-local-login-password'
+
 export function Login() {
     const [users, setUsers] = useState([])
     const [credentials, setCredentials] = useState(userService.getEmptyUser())
@@ -26,7 +28,7 @@ export function Login() {
 
     
         try {
-            const userCreds = { ...credentials, password: 'mySecretPassword' }
+            const userCreds = { ...credentials, password: DEMO_LOGIN_PASSWORD }
             await login(userCreds)
             const backToUrl = location.state?.from || '/'
             const dataToRestore = location.state || {}
