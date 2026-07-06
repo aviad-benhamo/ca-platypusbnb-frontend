@@ -17,3 +17,5 @@ GitHub Repository Standard release workflow.
 
 - Documented that release preparation must follow the GitHub Repository
   Standard source of truth before any tag or GitHub Release is created.
+- Updated vulnerable production dependencies and pinned safe transitive
+  resolutions for `socket.io-parser` and `@babel/runtime`.
