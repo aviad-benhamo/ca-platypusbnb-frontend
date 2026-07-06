@@ -27,6 +27,10 @@ This repository contains the frontend application for the PlatypusBNB project.
 It provides the browsing, booking, account, host-listing, and dashboard user
 interfaces for an Airbnb-style lodging experience.
 
+The PlatypusBNB project is split into two separate repositories:
+- **Frontend Client**: [ca-platypusbnb-frontend](https://github.com/aviad-benhamo/ca-platypusbnb-frontend)
+- **Backend API**: [ca-platypusbnb-backend](https://github.com/aviad-benhamo/ca-platypusbnb-backend)
+
 The project currently supports two runtime modes:
 
 - Local demo mode backed by in-repository mock data and a dummy socket service
