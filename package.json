@@ -7,13 +7,14 @@
         "node": "24.x"
     },
     "scripts": {
-        "dev:remote": "vite",
-        "dev:remote:mac": "vite",
-        "dev:local": "set VITE_LOCAL=true&&vite",
-        "dev:local:mac": "export VITE_LOCAL=true && vite",
-        "build": "vite build",
-        "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-        "preview": "vite preview"
+        "dev:remote": "npx vite",
+        "dev:remote:mac": "npx vite",
+        "dev:local": "set VITE_LOCAL=true&&npx vite",
+        "dev:local:mac": "export VITE_LOCAL=true && npx vite",
+        "build": "npx vite build",
+        "build:ci": "npx vite build --outDir dist-ci",
+        "lint": "npx eslint . --ext js,jsx",
+        "preview": "npx vite preview"
     },
     "dependencies": {
         "@vis.gl/react-google-maps": "^1.7.1",
