@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to this repository will be documented in this file.
+
+The format is intentionally lightweight and follows the repository's
+GitHub Repository Standard release workflow.
+
+## [Unreleased]
+
+### Added
+
+- Added the initial changelog baseline for future release tracking.
+- Added a release-readiness document that explains why the repository is not
+  ready for a public `v0.1.0` release yet.
+
+### Changed
+
+- Documented that release preparation must follow the GitHub Repository
+  Standard source of truth before any tag or GitHub Release is created.

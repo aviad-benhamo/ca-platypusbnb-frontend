@@ -1,8 +1,23 @@
-# React + Vite
+# PlatypusBNB Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains the Vite and React frontend for the PlatypusBNB
+project.
 
-Currently, two official plugins are available:
+## Current Documentation Baseline
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The repository is still in a pre-release documentation state.
+
+- Release readiness: [docs/release-readiness.md](docs/release-readiness.md)
+- Validation baseline: [docs/validation.md](docs/validation.md)
+- Runtime configuration: [docs/runtime-configuration.md](docs/runtime-configuration.md)
+- Public data review: [docs/public-data-review.md](docs/public-data-review.md)
+- Media review: [docs/media-review.md](docs/media-review.md)
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
+
+## Release Status
+
+The current release readiness is `Not Ready`.
+
+Do not create a public `v0.1.0` tag or GitHub Release until the remaining
+approved remediation work is complete and the repository passes final GRS
+verification.
