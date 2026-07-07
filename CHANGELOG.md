@@ -1,11 +1,11 @@
-# Changelog
+﻿# Changelog
 
 All notable changes to this repository will be documented in this file.
 
 The format is intentionally lightweight and follows the repository's
 GitHub Repository Standard release workflow.
 
-## [Unreleased]
+## [0.1.0] - 2026-07-07
 
 ### Added
 
@@ -22,3 +22,4 @@ GitHub Repository Standard release workflow.
   Standard source of truth before any tag or GitHub Release is created.
 - Updated vulnerable production dependencies and pinned safe transitive
   resolutions for `socket.io-parser` and `@babel/runtime`.
+
