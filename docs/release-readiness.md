@@ -14,14 +14,21 @@ The repository should remain in a pre-release state until the approved
 remediation work is complete and the final GRS verification confirms that the
 repository is ready for a public milestone.
 
+The repository homepage currently points to the experimental public demo at
+<https://platypusbnb.onrender.com/>. That live URL improves visitor clarity,
+but it does not change the release decision for this repository.
+
 ## Why The Repository Is Not Ready Yet
 
-- `README.md` is still a starter template and is not yet the repository source
-  of truth.
+- The public homepage now points to a live demo, but the deployment story is
+  still only partially documented and remains coupled to sibling backend
+  delivery assumptions.
 - The default production build still writes to `../backend/public`, so the
   deployment story remains coupled to the sibling backend workflow.
 - The repository has validation and support documents, but it does not yet have
   the final documentation baseline expected for a public release decision.
+- Dependency security remediation must remain resolved and verified before a
+  public release can be proposed.
 - `package.json` intentionally remains at version `0.0.0` until the repository
   is approved for a real public version.
 

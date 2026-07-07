@@ -15,6 +15,9 @@ GitHub Repository Standard release workflow.
 
 ### Changed
 
+- Updated the README and release-readiness docs to align the repository with
+  the experimental public homepage at `https://platypusbnb.onrender.com/`
+  while keeping release readiness at `Not Ready`.
 - Documented that release preparation must follow the GitHub Repository
   Standard source of truth before any tag or GitHub Release is created.
 - Updated vulnerable production dependencies and pinned safe transitive

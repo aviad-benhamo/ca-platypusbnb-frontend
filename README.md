@@ -15,8 +15,9 @@ still going through GitHub Repository Standard remediation.
 - Current release readiness: `Not Ready`
 - Public release target: `v0.1.0` only after approved remediation and final
   verification
-- Demo strategy: repository-managed screenshots only; no public live deployment
-  is currently documented
+- Public homepage / demo: <https://platypusbnb.onrender.com/>
+- Deployment status: experimental public demo is available, but the repository
+  does not yet document a standalone frontend release flow
 
 See [docs/release-readiness.md](docs/release-readiness.md) for the current
 release baseline and gating details.
@@ -39,6 +40,11 @@ The project currently supports two runtime modes:
 The frontend remains coupled to a sibling backend deployment flow because the
 default production build output still targets `../backend/public`.
 
+The current public repository homepage points to the experimental PlatypusBNB
+demo at <https://platypusbnb.onrender.com/>. That URL should be treated as a
+live project preview rather than evidence that the frontend repository has a
+release-ready standalone deployment pipeline.
+
 ## Features
 
 - Browse stays, search by route parameters, and view stay details pages
@@ -52,6 +58,10 @@ default production build output still targets `../backend/public`.
   events
 
 ## Screenshots / Demo
+
+Experimental public demo:
+
+- Live homepage: <https://platypusbnb.onrender.com/>
 
 Repository-managed screenshots:
 
@@ -233,7 +243,8 @@ No dedicated `ROADMAP.md` exists yet.
 Near-term repository work is currently focused on:
 
 - Completing the remaining GRS remediation items
-- Finalizing the README and release-readiness documentation baseline
+- Maintaining alignment between repository metadata, README, and release
+  readiness documentation
 - Clarifying the long-term deployment target for standalone frontend vs.
   backend-coupled delivery
 
