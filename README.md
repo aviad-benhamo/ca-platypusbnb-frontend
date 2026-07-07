@@ -3,24 +3,24 @@
 ## Badges
 
 ![Status: Experimental](https://img.shields.io/badge/status-experimental-orange)
-![Release: Not%20Ready](https://img.shields.io/badge/release-not%20ready-red)
+![Release: v0.1.0](https://img.shields.io/badge/release-v0.1.0-blue)
 ![Node: 24.x](https://img.shields.io/badge/node-24.x-339933)
 
 ## Project Status
 
-PlatypusBNB Frontend is an experimental React and Vite application that is
-still going through GitHub Repository Standard remediation.
+PlatypusBNB Frontend is an experimental React and Vite application with an
+approved `v0.1.0` release baseline.
 
-- Current package version: `0.0.0`
-- Current release readiness: `Not Ready`
-- Public release target: `v0.1.0` only after approved remediation and final
-  verification
+- Current package version: `0.1.0`
+- Current release status: `Released`
+- Current GitHub Release: [`v0.1.0`](https://github.com/aviad-benhamo/ca-platypusbnb-frontend/releases/tag/v0.1.0)
 - Public homepage / demo: <https://platypusbnb.onrender.com/>
 - Deployment status: experimental public demo is available, but the repository
-  does not yet document a standalone frontend release flow
+  still does not document a standalone frontend release flow
 
 See [docs/release-readiness.md](docs/release-readiness.md) for the current
-release baseline and gating details.
+release baseline and [RELEASE_NOTES_v0.1.0.md](RELEASE_NOTES_v0.1.0.md) for
+the published release notes source.
 
 ## Overview
 
@@ -41,9 +41,10 @@ The frontend remains coupled to a sibling backend deployment flow because the
 default production build output still targets `../backend/public`.
 
 The current public repository homepage points to the experimental PlatypusBNB
-demo at <https://platypusbnb.onrender.com/>. That URL should be treated as a
-live project preview rather than evidence that the frontend repository has a
-release-ready standalone deployment pipeline.
+demo at <https://platypusbnb.onrender.com/>. That URL is part of the released
+repository baseline, but it should still be treated as a live project preview
+rather than evidence that the frontend repository has a standalone deployment
+pipeline.
 
 ## Features
 
@@ -235,6 +236,8 @@ Known documentation and release context:
 - Validation notes: [docs/validation.md](docs/validation.md)
 - Public sample-data review: [docs/public-data-review.md](docs/public-data-review.md)
 - Release baseline: [docs/release-readiness.md](docs/release-readiness.md)
+- Release notes source: [RELEASE_NOTES_v0.1.0.md](RELEASE_NOTES_v0.1.0.md)
+- GitHub Release: [v0.1.0](https://github.com/aviad-benhamo/ca-platypusbnb-frontend/releases/tag/v0.1.0)
 
 ## Roadmap
 

@@ -3,52 +3,49 @@
 ## Purpose
 
 This document records the current release baseline for the frontend repository
-and defines the documentation expectations that must be satisfied before a
-public `v0.1.0` milestone is proposed.
+after the approved `v0.1.0` release and defines the documentation state that
+future changes should preserve.
 
 ## Current Status
 
-Current release readiness: Not Ready
+Current release status: Released (`v0.1.0`)
 
-The repository should remain in a pre-release state until the approved
-remediation work is complete and the final GRS verification confirms that the
-repository is ready for a public milestone.
+The approved `v0.1.0` release was published on `2026-07-07`. The repository
+remains experimental in product maturity, but its version metadata,
+documentation, tag, and GitHub Release should now stay aligned with that
+published baseline.
 
 The repository homepage currently points to the experimental public demo at
-<https://platypusbnb.onrender.com/>. That live URL improves visitor clarity,
-but it does not change the release decision for this repository.
+<https://platypusbnb.onrender.com/>. That live URL is part of the released
+baseline, but it does not imply that the frontend has a standalone deployment
+pipeline independent of the sibling backend flow.
 
-## Why The Repository Is Not Ready Yet
+## Current Release Baseline
 
-- The public homepage now points to a live demo, but the deployment story is
-  still only partially documented and remains coupled to sibling backend
-  delivery assumptions.
+- `package.json` version: `0.1.0`
+- `package-lock.json` root version: `0.1.0`
+- Git tag: `v0.1.0`
+- GitHub Release: `v0.1.0`
+- `CHANGELOG.md` keeps a fresh empty `Unreleased` section above the released
+  `0.1.0` entry
+
+## Ongoing Constraints
+
 - The default production build still writes to `../backend/public`, so the
   deployment story remains coupled to the sibling backend workflow.
-- The repository has validation and support documents, but it does not yet have
-  the final documentation baseline expected for a public release decision.
-- Dependency security remediation must remain resolved and verified before a
-  public release can be proposed.
-- `package.json` intentionally remains at version `0.0.0` until the repository
-  is approved for a real public version.
-
-## Current Versioning Position
-
-- Current package version: `0.0.0`
-- Recommended public baseline after approved remediation: `v0.1.0`
-- Recommendation timing: only after final verification and explicit approval to
-  prepare a release
-
-This issue does not create a tag, does not publish a GitHub Release, and does
-not promote the repository to a release-ready state.
+- The public homepage is still an experimental live demo, not a standalone
+  frontend release platform.
+- Future documentation or code changes should be recorded under
+  `## [Unreleased]` until the next approved release is prepared.
 
 ## Release Source Of Truth
 
-Future release preparation must follow these GRS sources:
+Future release preparation and post-release consistency checks should follow
+these GRS sources:
 
 - `GRS.md`
 - `docs/github-cli-release.md`
 
 Use the GRS release workflow to confirm documentation state, validation, tag
-format, release notes structure, and release gating before any public release
+format, release notes structure, and release gating before any future release
 action is taken.

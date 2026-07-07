@@ -1,10 +1,19 @@
-﻿## Added
+# ca-platypusbnb-frontend v0.1.0
+
+First approved release baseline for the PlatypusBNB frontend repository.
+
+## Added
 
 - Added the initial changelog baseline for future release tracking.
-- Added a release-readiness document that explains why the repository is not ready for a public 0.1.0 release yet.
+- Added release-readiness, runtime, validation, media-review, and
+  public-data-review documentation for the first approved release baseline.
 
 ## Changed
 
-- Updated the README and release-readiness docs to align the repository with the experimental public homepage at https://platypusbnb.onrender.com/ while keeping release readiness at Not Ready.
-- Documented that release preparation must follow the GitHub Repository Standard source of truth before any tag or GitHub Release is created.
-- Updated vulnerable production dependencies and pinned safe transitive resolutions for socket.io-parser and @babel/runtime.
+- Updated the README, release notes, and release-readiness documentation to
+  align the repository with the approved `v0.1.0` release and the experimental
+  public demo at `https://platypusbnb.onrender.com/`.
+- Documented the published release baseline, including version metadata,
+  changelog structure, and release references for future work.
+- Updated vulnerable production dependencies and pinned safe transitive
+  resolutions for `socket.io-parser` and `@babel/runtime`.
